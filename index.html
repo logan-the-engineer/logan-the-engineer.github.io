@@ -5,11 +5,19 @@
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 	Content updated for Logan Lara's SWE portfolio
 -->
-<html>
+<html lang="en">
 	<head>
 		<title>Logan Lara — Software Engineer</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="Portfolio of Logan Lara: B.S. Computer Science, WGU (Dec 2026), open to new-grad software engineering and entry-level security roles (security operations, detection, security engineering) in the Bay Area or US-remote." />
+		<meta property="og:type" content="website" />
+		<meta property="og:title" content="Logan Lara — Software Engineer" />
+		<meta property="og:description" content="B.S. Computer Science, WGU (Dec 2026) | Security Operations &amp; Software Engineering | Python · FastAPI · PyTorch. Open to new-grad software engineering and entry-level security roles in the Bay Area or US-remote." />
+		<meta property="og:url" content="https://logan-the-engineer.github.io/" />
+		<meta property="og:image" content="https://logan-the-engineer.github.io/images/banner.jpg" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<link rel="icon" href="data:," />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -631,9 +639,87 @@
 					font-size: 5em;
 				}
 			}
+
+			/* ── Template dark-theme section overrides and accessibility ── */
+			#main > section.one,
+			#main > section.two,
+			#main > section.three,
+			#main > section.four {
+				background-image: none;
+			}
+
+			#main > section.one {
+				background-color: var(--surface);
+				background-image: linear-gradient(180deg, rgba(7, 9, 15, 0.82) 0%, rgba(7, 9, 15, 0.90) 100%), url("images/banner.jpg");
+				background-size: cover;
+				background-position: center center;
+			}
+
+			#main > section.two   { background-color: var(--surface-2); }
+			#main > section.three { background-color: var(--surface); }
+			#main > section.four  { background-color: var(--surface-2); }
+
+			#security p {
+				font-size: 0.92em;
+				line-height: 1.88;
+				color: var(--text-secondary);
+				max-width: 640px;
+				margin: 0 auto 1.3em auto;
+				text-align: left;
+			}
+
+			#security p strong {
+				color: var(--accent);
+				font-weight: 600;
+			}
+
+			#security a {
+				color: var(--accent);
+				border-bottom: 1px solid rgba(34, 211, 238, 0.4);
+			}
+
+			#security a:hover {
+				color: #38ddf0;
+				border-bottom-color: #38ddf0;
+			}
+
+			a:focus-visible,
+			button:focus-visible,
+			input:focus-visible,
+			select:focus-visible,
+			textarea:focus-visible {
+				outline: 2px solid #67e8f9 !important;
+				outline-offset: 2px;
+			}
+
+			.skip-link {
+				position: absolute;
+				left: -9999px;
+				top: 0;
+				z-index: 100000;
+				background: var(--surface);
+				color: var(--text-primary);
+				border: 1px solid var(--accent);
+				padding: 0.75em 1.25em;
+			}
+
+			.skip-link:focus {
+				left: 0;
+			}
+
+			/* Respect reduced-motion preferences */
+			@media (prefers-reduced-motion: reduce) {
+				*, *::before, *::after {
+					animation-duration: 0.001ms !important;
+					animation-iteration-count: 1 !important;
+					transition-duration: 0.001ms !important;
+					scroll-behavior: auto !important;
+				}
+			}
 		</style>
 	</head>
 	<body class="is-preload">
+		<a class="skip-link" href="#main">Skip to main content</a>
 
 		<!-- Header -->
 			<div id="header">
@@ -652,6 +738,7 @@
 							<ul>
 								<li><a href="#top" id="top-link"><span class="icon solid fa-home">Intro</span></a></li>
 								<li><a href="#projects" id="projects-link"><span class="icon solid fa-code">Projects</span></a></li>
+								<li><a href="#security" id="security-link"><span class="icon solid fa-shield-alt">Security</span></a></li>
 								<li><a href="#about" id="about-link"><span class="icon solid fa-user">About</span></a></li>
 								<li><a href="#contact" id="contact-link"><span class="icon solid fa-envelope">Contact</span></a></li>
 							</ul>
@@ -663,8 +750,8 @@
 
 					<!-- Social Icons -->
 						<ul class="icons">
-							<li><a href="https://www.linkedin.com/in/logantheengineer" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
-							<li><a href="https://github.com/logan-the-engineer" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+							<li><a href="https://www.linkedin.com/in/logantheengineer" class="icon brands fa-linkedin" aria-label="LinkedIn"><span class="label">LinkedIn</span></a></li>
+							<li><a href="https://github.com/logan-the-engineer" class="icon brands fa-github" aria-label="GitHub"><span class="label">GitHub</span></a></li>
 						</ul>
 
 				</div>
@@ -672,18 +759,18 @@
 			</div>
 
 		<!-- Main -->
-			<div id="main">
+			<main id="main">
 
 				<!-- Intro -->
 					<section id="top" class="one dark cover">
 						<div class="container">
 							<header>
 								<h2 class="alt">Hi, I'm <strong>Logan Lara</strong>.<br />I build <strong>software systems</strong>.</h2>
-								<p class="tagline">CS @ WGU &nbsp;|&nbsp; Python · FastAPI · PyTorch &nbsp;|&nbsp; Seeking SWE New Grad &amp; Intern Roles</p>
+								<p class="tagline">B.S. Computer Science, WGU (Dec 2026) &nbsp;|&nbsp; Security Operations &amp; Software Engineering &nbsp;|&nbsp; Python · FastAPI · PyTorch</p>
 							</header>
 							<footer>
 								<a href="https://github.com/logan-the-engineer/logans-algorithmic-trading-platform" class="button scrolly">View Project</a>
-								<a href="https://github.com/logan-the-engineer/logan-the-engineer.github.io/blob/main/Resume.pdf" class="button alt scrolly">Resume</a>
+								<a href="Resume.pdf" class="button alt scrolly">Resume</a>
 							</footer>
 						</div>
 					</section>
@@ -719,9 +806,9 @@
 									</div>
 								</div>
 
-								<p>A production-quality algorithmic trading and backtesting platform following a strict layered monolith architecture (HTTP to service to domain to infra) with enforced unidirectional dependency flow, keeping the simulation engine independently testable and strategies hot-swappable.</p>
+								<p>An algorithmic trading and backtesting platform with a layered, unidirectional dependency flow (HTTP → service → domain → infra), keeping the simulation engine independently testable and strategies hot-swappable.</p>
 
-								<p>The backtesting engine runs a bar-by-bar simulation loop, ingesting live OHLCV data via yfinance, applying configurable fees and slippage in basis points, and computing real performance metrics: total return, CAGR, Sharpe ratio, max drawdown, and win rate.</p>
+								<p>The backtesting engine runs a bar-by-bar simulation loop, ingesting historical OHLCV data via yfinance, applying configurable fees and slippage in basis points, and computing real performance metrics: total return, CAGR, Sharpe ratio, max drawdown, and win rate.</p>
 
 								<p>Two trained ML strategies are integrated: a RandomForest classifier on gold futures (GC=F) and a stateful Deep Q-Network agent on SPY with a 10-bar lookback buffer. Each strategy owns its own feature pipeline and is registered via a graceful-skip pattern that allows the app to start regardless of artifact availability.</p>
 
@@ -747,6 +834,25 @@
 						</div>
 					</section>
 
+				<!-- Security -->
+					<section id="security" class="two">
+						<div class="container">
+
+							<header>
+								<h2>Security</h2>
+							</header>
+
+							<div class="section-divider"></div>
+
+							<p>At <strong>Jackson Financial Inc.</strong>, I worked as a Cybersecurity Analyst Associate in a Security Operations Center, analyzing 900+ phishing incidents and investigating 400+ potential threats across cloud and network environments using Splunk, CrowdStrike, Palo Alto Networks, and Microsoft Azure.</p>
+
+							<p>Hands-on security training in progress on TryHackMe: <a href="https://tryhackme.com/p/T883" target="_blank">tryhackme.com/p/T883</a>.</p>
+
+							<p>Security-leaning resume: <a href="Resume-Security.pdf" target="_blank">Resume-Security.pdf</a></p>
+
+						</div>
+					</section>
+
 				<!-- About -->
 					<section id="about" class="three">
 						<div class="container">
@@ -757,15 +863,15 @@
 
 							<div class="section-divider"></div>
 
-							<p>CS student at Western Governors University targeting SWE new grad and intern roles, with hands-on experience across security engineering, embedded systems, and AI evaluation.</p>
+							<p>B.S. Computer Science student at Western Governors University (Dec 2026) with experience in security operations, software engineering, and AI evaluation.</p>
 
-							<p>At <strong>Jackson Financial</strong>, I performed infrastructure and endpoint security engineering, investigated threats across cloud and network environments, and led the weekend SOC shift handling incident triage, response coordination, and end-of-shift handoffs. I also analyzed 900+ phishing incidents, protecting $600k+ in client assets.</p>
+							<p>At <strong>Jackson Financial Inc.</strong>, I worked as a Cybersecurity Analyst Associate in a Security Operations Center, investigating threats across cloud and network environments and validating endpoint/infrastructure security tooling. I also analyzed 900+ phishing incidents, protecting $600k+ in client assets.</p>
 
 							<p>As a <strong>Controls Engineer Intern at Lear Corporation</strong>, I self-taught ladder logic in one week, then diagnosed a critical false-pass bug in a car seat functionality PLC test whose fix prompted a company-wide code review.</p>
 
 							<p>Outside of technical work, I served as <strong>President of my university's NSBE chapter</strong>, rebuilding the executive board after COVID-era attrition, designing a two-tier task management system to replace ad hoc coordination, and restructuring the chapter's meeting cadence. The chapter earned Outstanding Professional Organization of the Year and 2nd Place for NSBE Region IV Chapter of the Year during my term.</p>
 
-							<p>Open to SWE new grad and intern opportunities, with particular interest in FAANG and quantitative finance.</p>
+							<p>Open to new-grad software engineering and entry-level security roles (security operations, detection, security engineering) in the Bay Area or US-remote.</p>
 
 						</div>
 					</section>
@@ -780,14 +886,14 @@
 
 							<div class="section-divider"></div>
 
-							<p>Email: <a href="mailto:loganlara1@gmail.com">loganlara1@gmail.com</a></p>
+							<p>Email: <a href="mailto:llara84@wgu.edu">llara84@wgu.edu</a></p>
 							<p><a href="https://www.linkedin.com/in/logantheengineer/" target="_blank">LinkedIn</a></p>
 							<p><a href="https://github.com/logan-the-engineer" target="_blank">GitHub</a></p>
 
 						</div>
 					</section>
 
-			</div>
+			</main>
 
 		<!-- Footer -->
 			<div id="footer">
