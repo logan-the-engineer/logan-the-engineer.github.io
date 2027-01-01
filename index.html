@@ -7,12 +7,12 @@
 -->
 <html lang="en">
 	<head>
-		<title>Logan Lara — Software Engineer</title>
+		<title>Logan Lara | Software Engineer</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="description" content="Portfolio of Logan Lara: B.S. Computer Science, WGU (Dec 2026), open to new-grad software engineering and entry-level security roles (security operations, detection, security engineering, AI security) in the Bay Area or US-remote." />
 		<meta property="og:type" content="website" />
-		<meta property="og:title" content="Logan Lara — Software Engineer" />
+		<meta property="og:title" content="Logan Lara | Software Engineer" />
 		<meta property="og:description" content="B.S. Computer Science, WGU (Dec 2026) | Security Operations, LLM Evaluation &amp; Software Engineering | Python · FastAPI · PyTorch. Open to new-grad software engineering, entry-level security, and AI security roles in the Bay Area or US-remote." />
 		<meta property="og:url" content="https://logan-the-engineer.github.io/" />
 		<meta property="og:image" content="https://logan-the-engineer.github.io/images/banner.jpg" />
@@ -73,14 +73,14 @@
 			#header .top   { border-bottom: 1px solid var(--border); }
 			#header .bottom { border-top: 1px solid var(--border); }
 
-			/* Logo — override absolute positioning so avatar stacks above name */
+			/* Logo: override absolute positioning so avatar stacks above name */
 			#logo .image {
 				position: relative !important;
 				display: block;
 				margin: 0 0 0.65em 0;
 			}
 
-			/* Avatar — double-ring treatment */
+			/* Avatar: double-ring treatment */
 			.image.avatar35 img {
 				border: 2px solid var(--accent);
 				border-radius: 50%;
@@ -250,7 +250,7 @@
 				line-height: 1.75;
 			}
 
-			/* Staggered entrance — fires once main.js removes .is-preload */
+			/* Staggered entrance: fires once main.js removes .is-preload */
 			body:not(.is-preload) #top header {
 				animation: fade-in-up 0.7s cubic-bezier(0.4, 0, 0.2, 1) both;
 			}
@@ -308,7 +308,7 @@
 				z-index: 1;
 			}
 
-			/* Low-opacity background numerals — depth detail */
+			/* Low-opacity background numerals: depth detail */
 			.two header, .three header, .four header {
 				position: relative;
 				overflow: hidden;
@@ -586,7 +586,7 @@
 
 			/* ── Micro-interactions ── */
 
-			/* Tag hover — scale lift */
+			/* Tag hover: scale lift */
 			.tag {
 				transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.18s ease;
 			}
@@ -785,7 +785,7 @@
 
 							<div class="project-card">
 								<h3>Algorithmic Trading &amp; Backtesting Platform</h3>
-								<p class="project-meta">Python · FastAPI · PyTorch · scikit-learn · pandas · yfinance · pytest &nbsp;|&nbsp; Mar 2026 – Present</p>
+								<p class="project-meta">Python · FastAPI · PyTorch · scikit-learn · pandas · yfinance · pytest &nbsp;|&nbsp; Mar 2026 to Present</p>
 
 								<div class="project-stat-row">
 									<div class="project-stat">
@@ -806,13 +806,13 @@
 									</div>
 								</div>
 
-								<p>An algorithmic trading and backtesting platform with a layered, unidirectional dependency flow (HTTP → service → domain → infra), keeping the simulation engine independently testable and strategies hot-swappable.</p>
+								<p>A trading and backtesting platform built in four layers, with dependencies flowing one way (HTTP → service → domain → infra). The simulation engine can be tested on its own, and strategies can be swapped out without touching the rest of the app.</p>
 
-								<p>The backtesting engine runs a bar-by-bar simulation loop, ingesting historical OHLCV data via yfinance, applying configurable fees and slippage in basis points, and computing real performance metrics: total return, CAGR, Sharpe ratio, max drawdown, and win rate.</p>
+								<p>The backtesting engine walks historical OHLCV data bar by bar (loaded through yfinance), applies configurable fees and slippage in basis points, and computes total return, CAGR, Sharpe ratio, max drawdown, and win rate.</p>
 
-								<p>Two trained ML strategies are integrated: a RandomForest classifier on gold futures (GC=F) and a stateful Deep Q-Network agent on SPY with a 10-bar lookback buffer. Each strategy owns its own feature pipeline and is registered via a graceful-skip pattern that allows the app to start regardless of artifact availability.</p>
+								<p>It ships with two trained ML strategies: a RandomForest classifier on gold futures (GC=F) and a stateful Deep Q-Network agent on SPY with a 10-bar lookback buffer. Each strategy has its own feature pipeline and registers through a graceful-skip pattern, so the app still starts if an artifact is missing.</p>
 
-								<p>The test suite uses a mock MarketDataPort that eliminates all network calls, validating happy-path and error-path behavior end-to-end across 7 test files.</p>
+								<p>The test suite mocks MarketDataPort so no test touches the network, and it covers happy-path and error-path behavior end to end across 7 test files.</p>
 
 								<div class="tag-list">
 									<span class="tag">Layered Monolith</span>
@@ -831,7 +831,7 @@
 								</div>
 							</div>
 
-							<p><strong>Agent-workflow case study:</strong> <a href="https://github.com/logan-the-engineer/agent-workflow-patterns" target="_blank">Trustworthy records for an AI-assisted multi-agent workflow</a> &mdash; a sanitized study of one-writer discipline, append-only records, and fail-closed checks for agent sessions sharing one repository.</p>
+							<p><strong>Agent-workflow case study:</strong> <a href="https://github.com/logan-the-engineer/agent-workflow-patterns" target="_blank">Trustworthy records for an AI-assisted multi-agent workflow</a>. The study covers one-writer discipline, append-only records, and fail-closed checks for agent sessions that share one repository.</p>
 
 						</div>
 					</section>
@@ -846,11 +846,11 @@
 
 							<div class="section-divider"></div>
 
-							<p>At <strong>Jackson Financial Inc.</strong>, I worked as a Cybersecurity Analyst Associate in a Security Operations Center, analyzing 900+ phishing incidents and investigating 400+ potential threats across cloud and network environments using Splunk, CrowdStrike, Palo Alto Networks, and Microsoft Azure.</p>
+							<p>At <strong>Jackson Financial Inc.</strong>, I worked as a Cybersecurity Analyst Associate in a Security Operations Center. I investigated 400+ potential threats across cloud and network environments using Splunk, CrowdStrike, Palo Alto Networks, and Microsoft Azure, and I analyzed 900+ phishing incidents.</p>
 
-							<p>Hands-on security training in progress on TryHackMe: <a href="https://tryhackme.com/p/T883" target="_blank">tryhackme.com/p/T883</a>.</p>
+							<p>I'm also working through hands-on security training on TryHackMe: <a href="https://tryhackme.com/p/T883" target="_blank">tryhackme.com/p/T883</a>.</p>
 
-							<p>Security-leaning resume: <a href="Resume-Security.pdf" target="_blank">Resume-Security.pdf</a></p>
+							<p>Security resume: <a href="Resume-Security.pdf" target="_blank">Resume-Security.pdf</a></p>
 
 						</div>
 					</section>
@@ -865,17 +865,17 @@
 
 							<div class="section-divider"></div>
 
-							<p>B.S. Computer Science student at Western Governors University (Dec 2026) with experience in security operations, software engineering, and AI evaluation.</p>
+							<p>I graduated in December 2026 with a B.S. in Computer Science from Western Governors University. I have experience in security operations, software engineering, and AI evaluation.</p>
 
-							<p>At <strong>Jackson Financial Inc.</strong>, I worked as a Cybersecurity Analyst Associate in a Security Operations Center, investigating threats across cloud and network environments and validating endpoint/infrastructure security tooling. I also analyzed 900+ phishing incidents, protecting $600k+ in client assets.</p>
+							<p>At <strong>Jackson Financial Inc.</strong>, I worked as a Cybersecurity Analyst Associate in a Security Operations Center. I investigated threats across cloud and network environments, validated endpoint and infrastructure security tooling, and analyzed 900+ phishing incidents, protecting $600k+ in client assets.</p>
 
-							<p>As a <strong>Controls Engineer Intern at Lear Corporation</strong>, I self-taught ladder logic in one week, then diagnosed a critical false-pass bug in a car seat functionality PLC test whose fix prompted a company-wide code review.</p>
+							<p>As a <strong>Controls Engineer Intern at Lear Corporation</strong>, I taught myself ladder logic in one week and diagnosed a critical false-pass bug in a car seat functionality PLC test. I presented my findings to 40+ engineers and managers, prompting a company-wide code review of PLC test systems.</p>
 
-							<p>Outside of technical work, I served as <strong>President of my university's NSBE chapter</strong>, rebuilding the executive board after COVID-era attrition, designing a two-tier task management system to replace ad hoc coordination, and restructuring the chapter's meeting cadence. The chapter earned Outstanding Professional Organization of the Year and 2nd Place for NSBE Region IV Chapter of the Year during my term.</p>
+							<p>Outside of work and school, I served as <strong>President of my university's NSBE chapter</strong>. I rebuilt the executive board after COVID-era attrition, designed a two-tier task management system to replace ad hoc coordination, and restructured the chapter's meeting cadence. During my term, the chapter earned Outstanding Professional Organization of the Year and 2nd Place for NSBE Region IV Chapter of the Year.</p>
 
-							<p>Open to new-grad software engineering and entry-level security roles (security operations, detection, security engineering, AI security) in the Bay Area or US-remote.</p>
+							<p>I'm open to new-grad software engineering and entry-level security roles (security operations, detection, security engineering, AI security) in the Bay Area or US-remote.</p>
 
-							<p><strong>Role-tailored resumes:</strong> <a href="Resume-HPE-SoftwareEngineerI.pdf" target="_blank">HPE Software Engineer I (networking / test automation)</a> &middot; <a href="Resume-Fortinet-FortiSIEM.pdf" target="_blank">Fortinet FortiSIEM (threat detection / log analysis)</a>.</p>
+							<p><strong>Resumes by role:</strong> <a href="Resume-HPE-SoftwareEngineerI.pdf" target="_blank">HPE Software Engineer I (networking and test automation)</a> &middot; <a href="Resume-Fortinet-FortiSIEM.pdf" target="_blank">Fortinet FortiSIEM (threat detection and log analysis)</a>.</p>
 
 						</div>
 					</section>
